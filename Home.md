@@ -7,7 +7,7 @@ Welcome to the getPathCefRakNetAsi wiki!
 
 
 Пример:
-
+{
 `IRawPacket:244(playerid, BitStream:bs)`
 `{`
 	`static`
@@ -26,3 +26,4 @@ Welcome to the getPathCefRakNetAsi wiki!
         `cef_create_browser(playerid, 5, str_url, false, false);`
   	`return 1;`
 `}`
+}
