@@ -9,7 +9,6 @@ Welcome to the getPathCefRakNetAsi wiki!
 Пример:
 
 IRawPacket:244(playerid, BitStream:bs)
-
 	static
 	hash[32 + 1], len;
 
