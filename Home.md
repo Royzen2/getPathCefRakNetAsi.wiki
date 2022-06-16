@@ -9,6 +9,7 @@ Welcome to the getPathCefRakNetAsi wiki!
 Пример:
 
 IRawPacket:244(playerid, BitStream:bs)
+{
 	static
 	hash[32 + 1], len;
 
@@ -24,7 +25,7 @@ IRawPacket:244(playerid, BitStream:bs)
         format(str_url, sizeof str_url, "file:///%s/cef/assets/index.html", hash);
         cef_create_browser(playerid, 5, str_url, false, false);
   	return 1;
-
+}
 
 
 
